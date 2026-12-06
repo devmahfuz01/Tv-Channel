@@ -69,8 +69,6 @@ https://tvsen6.aynaott.com/XMpHaEf0ANBhv8w6NWR7/index.m3u8#fb:M3U_World_4K
 http://103.190.133.68:1935/news21live/live/playlist.m3u8#fb:M3U_World_4K
 #EXTINF:-1 tvg-name="Star News" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/BD-Channel-logo/refs/heads/main/20261127_004238.png" group-title="Bangladesh 🇧🇩",Star News
 https://paid.onlybdgamer0.workers.dev/starnews.m3u8
-#EXTINF:-1 tvg-name="Duronto TV" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/BD-Channel-logo/refs/heads/main/20261127_020612.png" group-title="Bangladesh 🇧🇩",Duronto TV
-http://tv.roserhari.com:8282/DURANTA.TV.HD/tracks-v1a1/mono.m3u8?session=0326d432d362eca4fd9c1686c235e32a71d26784-a58868f0ede2213468c338e4-1796586765-1796565165
 #EXTINF:-1 tvg-name="Enter TV" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/BD-Channel-logo/refs/heads/main/20261127_020715.png" group-title="Bangladesh 🇧🇩",Enter TV
 https://live1.entertv.com.bd/entertv/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
 #EXTINF:-1 tvg-name="Jago News 24" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/BD-Channel-logo/refs/heads/main/20261127_002735.png" group-title="Bangladesh 🇧🇩",Jago News 24
@@ -175,6 +173,8 @@ https://cdn.rabta.stream/M-Sports/tracks-v1a1/mono.ts.m3u8
 https://yuppparoriglin.akamaized.net/181224/smil:wowkidzhindi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-name="ZB CARTOON" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/BD-Channel-logo/refs/heads/main/20261127_020348.png" group-title="Cartoon 🧑‍🎄",ZB CARTOON
 https://server.zillarbarta.com/zbcatun/video.m3u8#skym3u.dev
+#EXTINF:-1 tvg-name="Duronto TV" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/BD-Channel-logo/refs/heads/main/20261127_020612.png" group-title="Cartoon 🧑‍🎄",Duronto TV
+http://tv.roserhari.com:8282/DURANTA.TV.HD/tracks-v1a1/mono.m3u8?session=0326d432d362eca4fd9c1686c235e32a71d26784-a58868f0ede2213468c338e4-1796586765-1796565165
 #EXTINF:-1 tvg-name="Power Kids TV" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Cartoon-Channel-Logo/refs/heads/main/20261127_120701.png" group-title="Cartoon 🧑‍🎄",Power Kids TV
 https://cc-j2qrmdlg5y7lg.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-j2qrmdlg5y7lg/powerkids.m3u8#skym3u.dev
 #EXTINF:-1 tvg-name="Manoranjan Prime" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Cartoon-Channel-Logo/refs/heads/main/20261127_120824.png" group-title="Cartoon 🧑‍🎄",Manoranjan Prime
