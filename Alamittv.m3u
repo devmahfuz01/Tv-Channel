@@ -70,7 +70,7 @@ http://103.190.133.68:1935/news21live/live/playlist.m3u8#fb:M3U_World_4K
 #EXTINF:-1 tvg-name="Star News" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/BD-Channel-logo/refs/heads/main/20261127_004238.png" group-title="Bangladesh 🇧🇩",Star News
 https://paid.onlybdgamer0.workers.dev/starnews.m3u8
 #EXTINF:-1 tvg-name="Duronto TV" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/BD-Channel-logo/refs/heads/main/20261127_020612.png" group-title="Bangladesh 🇧🇩",Duronto TV
-https://rangdhonulive.samiulislamabhi.workers.dev/duRANTo/tracks-v1a1/mono.ts.m3u8
+http://tv.roserhari.com:8282/DURANTA.TV.HD/tracks-v1a1/mono.m3u8?session=0326d432d362eca4fd9c1686c235e32a71d26784-a58868f0ede2213468c338e4-1796586765-1796565165
 #EXTINF:-1 tvg-name="Enter TV" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/BD-Channel-logo/refs/heads/main/20261127_020715.png" group-title="Bangladesh 🇧🇩",Enter TV
 https://live1.entertv.com.bd/entertv/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
 #EXTINF:-1 tvg-name="Jago News 24" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/BD-Channel-logo/refs/heads/main/20261127_002735.png" group-title="Bangladesh 🇧🇩",Jago News 24
@@ -236,7 +236,7 @@ https://drk6xq0vhn.gpcdn.net/hls/id_hd_720/index.m3u8
 #EXTINF:-1 tvg-name="TLC HD" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Discovery-Channel-Logo/refs/heads/main/20261127_154059.png" group-title="Documentary 🌍",TLC HD
 https://drk6xq0vhn.gpcdn.net/hls/tlc_hd_720/index.m3u8
 #EXTINF:-1 tvg-name="MADANI TV" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Islamic-Channel-Logo/refs/heads/main/20261127_201459.png" group-title="Religious 🕌",MADANI TV
-https://tvsen7.aynaott.com/MadaniTV/index.m3u8#skym3u.dev
+http://tv.roserhari.com:8282/MADANI.TV.HD/tracks-v1a1/mono.m3u8?session=cda11c4763f1287b26b1eecc58e64ec5c8a34eb7-9490f7cbaea852c1bb46ac93-1796586765-1796565165
 #EXTINF:-1 tvg-name="Azan TV" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Islamic-Channel-Logo/refs/heads/main/20261127_201535.png" group-title="Religious 🕌",Azan TV
 https://dbcanada.sonarbanglatv.com/azantv/atv/index.m3u8#skym3u.dev
 #EXTINF:-1 tvg-name="Saudi Quran" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Islamic-Channel-Logo/refs/heads/main/20261127_201610.png" group-title="Religious 🕌",Saudi Quran
