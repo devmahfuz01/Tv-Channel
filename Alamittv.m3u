@@ -201,6 +201,8 @@ https://cc-szrmqvu8zkg16.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da6
 https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/playlist.m3u8#fb:M3U_World_4K
 #EXTINF:-1 tvg-name="Jungle Book" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Cartoon-Channel-Logo/refs/heads/main/20261127_125035.png" group-title="Cartoon 🧑‍🎄",Jungle Book
 https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
+#EXTINF:-1 tvg-name="Nick" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Cartoon-Channel-Logo/refs/heads/main/20261212_015657.png" group-title="Cartoon 🧑‍🎄",Nick
+http://live.balajibroadband.com:3500/live/1341.m3u8
 #EXTINF:-1 tvg-name="ZooMoo" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Cartoon-Channel-Logo/refs/heads/main/20261127_125121.png" group-title="Cartoon 🧑‍🎄",ZooMoo
 https://amg01553-blueantmediaasi-zoomoonz-samsungnz-rdufn.amagi.tv/playlist/amg01553-blueantmediaasi-zoomoonz-samsungnz/playlist.m3u8#skym3u.dev
 #EXTINF:-1 tvg-name="Epic Kids" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Cartoon-Channel-Logo/refs/heads/main/20261127_125157.png" group-title="Cartoon 🧑‍🎄",Epic Kids
@@ -211,10 +213,8 @@ https://s.emisoras.tv:8081/diostevekids/index.m3u8#skym3u.dev
 https://dltiqboxjw21d.cloudfront.net/index.m3u8#fb:M3U_World_4K
 #EXTINF:-1 tvg-name="Mattel Jr." tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Cartoon-Channel-Logo/refs/heads/main/20261127_125338.png" group-title="Cartoon 🧑‍🎄",Mattel Jr.
 https://dc6v647pwrp79.cloudfront.net/matjr.m3u8#fb:M3U_World_4K
-#EXTINF:-1 tvg-name="Tooky" group-title="Cartoon 🧑‍🎄",Tooky
+#EXTINF:-1 tvg-name="Tooky" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Cartoon-Channel-Logo/refs/heads/main/20261212_015602.png" group-title="Cartoon 🧑‍🎄",Tooky
 http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
-#EXTINF:-1 tvg-name="Nick" group-title="Cartoon 🧑‍🎄",Nick
-http://live.balajibroadband.com:3500/live/1341.m3u8
 #EXTINF:-1 tvg-name="Discovery HD" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Discovery-Channel-Logo/refs/heads/main/20261127_154451.png" group-title="Documentary 🌍",Discovery HD
 https://drk6xq0vhn.gpcdn.net/hls/discovery_hd_720/index.m3u8
 #EXTINF:-1 tvg-name="DISCOVERY SCIENCE HD" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Discovery-Channel-Logo/refs/heads/main/20261127_154330.png" group-title="Documentary 🌍",DISCOVERY SCIENCE HD
