@@ -33,8 +33,6 @@ https://tvsen6.aynaott.com/cvnhkyoetRtWZM57/index.m3u8
 https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8
 #EXTINF:-1 tvg-name="Desh TV" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/BD-Channel-logo/refs/heads/main/20261127_002144.png" group-title="Bangladesh 🇧🇩",Desh TV
 https://tvsen6.aynaott.com/ryFkXfhmcgjfhfhfnf/index.m3u8
-#EXTINF:-1 tvg-name="Mohona TV" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/BD-Channel-logo/refs/heads/main/20261127_003132.png" group-title="Bangladesh 🇧🇩",Mohona TV
-https://go.skym3u.dev/live/55ce/4743d954e66ab85b1a3d43eae178091587a11a56e27544a3736e3d39eac444e8ac992a6390408b16c0a2fa532b3e24dcc480895e38fcf0ebc815e85d9d097319f00b28b81e98fe0441484709.m3u8?s=6b75&id=zbqaoy
 #EXTINF:-1 tvg-name="Movie Bangla" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/BD-Channel-logo/refs/heads/main/20261127_003415.png" group-title="Bangladesh 🇧🇩",Movie Bangla
 http://alvetv.com/moviebanglatv/8080/index.m3u8#skym3u.dev
 #EXTINF:-1 tvg-name="Somoy TV" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/BD-Channel-logo/refs/heads/main/20261127_003928.png" group-title="Bangladesh 🇧🇩",Somoy TV
@@ -49,6 +47,8 @@ https://tvsen6.aynaott.com/LeUAsthsyhhsrerytik/index.m3u8
 https://tvsen6.aynaott.com/y0q9eFAuquAfgjxdfhdhh/index.m3u8
 #EXTINF:-1 tvg-name="Channel S" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/BD-Channel-logo/refs/heads/main/20261127_001810.png" group-title="Bangladesh 🇧🇩",Channel S
 https://drk6xq0vhn.gpcdn.net/hls/channel_s_hd_720/index.m3u8
+#EXTINF:-1 tvg-name="Channel 24" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/BD-Channel-logo/refs/heads/main/20261127_001537.png" group-title="Bangladesh 🇧🇩",Channel 24
+https://tvsen6.aynaott.com/ebbynsyhdbxcfgxfgj/index.m3u8
 #EXTINF:-1 tvg-name="NRB HD" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/BD-Channel-logo/refs/heads/main/20261127_020201.png" group-title="Bangladesh 🇧🇩",NRB HD
 https://app.ncare.live/live-orgin/nrb-eu.stream/playlist.m3u8#skym3u.dev
 #EXTINF:-1 tvg-name="BTV CTG" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/BD-Channel-logo/refs/heads/main/20261127_021642.png" group-title="Bangladesh 🇧🇩",BTV CTG
@@ -61,6 +61,10 @@ https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8#skym3u.d
 https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8
 #EXTINF:-1 tvg-name="Nagorik" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/BD-Channel-logo/refs/heads/main/20261127_003734.png" group-title="Bangladesh 🇧🇩",Nagorik
 https://box.bbaria.net/Nagorik_TV/tracks-v1a1/mono.m3u8#skym3u.dev
+#EXTINF:-1 tvg-name="Mohona Tv" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/BD-Channel-logo/refs/heads/main/20261127_003132.png" group-title="Bangladesh 🇧🇩",Mohona Tv
+https://drk6xq0vhn.gpcdn.net/hls/mohona_tv_720/index.m3u8
+#EXTINF:-1 tvg-name="Ekhon TV" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/BD-Channel-logo/refs/heads/main/20261211_141422.png" group-title="Bangladesh 🇧🇩",Ekhon TV
+https://tvsen6.aynaott.com/fbgZdfyjudjdj/index.m3u8
 #EXTINF:-1 tvg-name="My TV" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/BD-Channel-logo/refs/heads/main/20261127_003255.png" group-title="Bangladesh 🇧🇩",My TV
 https://tvsen6.aynaott.com/XMpHxfjhxdhxjh/index.m3u8
 #EXTINF:-1 tvg-name="News 21" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/BD-Channel-logo/refs/heads/main/20261127_020522.png" group-title="Bangladesh 🇧🇩",News 21
@@ -95,10 +99,8 @@ https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8
 https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8
 #EXTINF:-1 tvg-name="Doyel Tv" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/BD-Channel-logo/refs/heads/main/20261207_180345.png" group-title="Bangladesh 🇧🇩",Doyel Tv
 https://3d46w.doyeltv.com/memfs/aa3aa6f7-ec12-41a2-8183-a891e157bbf8.m3u8
-#EXTINF:-1 tvg-name="Channel 24" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/BD-Channel-logo/refs/heads/main/20261127_001537.png" group-title="Bangladesh 🇧🇩",Channel 24
-https://tvsen6.aynaott.com/ebbynsyhdbxcfgxfgj/index.m3u8
-#EXTINF:-1 tvg-name="Ekhon TV" group-title="Bangladesh 🇧🇩",Ekhon TV
-https://tvsen6.aynaott.com/fbgZdfyjudjdj/index.m3u8
+#EXTINF:-1 tvg-name="Ayna TV" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/BD-Channel-logo/refs/heads/main/20261212_013546.png" group-title="Bangladesh 🇧🇩",Ayna TV
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ayna.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="Star Jalsha HD" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/IND-Channel-Logo/refs/heads/main/20261127_093204.png" group-title="India 🇮🇳",Star Jalsha HD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8#skym3u.dev
 #EXTINF:-1 tvg-name="Zee Bangla HD" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/IND-Channel-Logo/refs/heads/main/20261127_093335.png" group-title="India 🇮🇳",Zee Bangla HD
@@ -142,7 +144,7 @@ https://tvsen6.aynaott.com/kolkatatv/index.m3u8?e=1784102634&u=ee5437a7-c16b-470
 #EXTINF:-1 tvg-name="ABP Ananda" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/IND-Channel-Logo/refs/heads/main/20261127_094842.png" group-title="India 🇮🇳",ABP Ananda
 https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master.m3u8
 #EXTINF:-1 tvg-name="Zee TV" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/IND-Channel-Logo/refs/heads/main/20261127_095133.png" group-title="India 🇮🇳",Zee TV
-http://41.205.93.154/ZEE-TV/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/zee_tv_hd_x7vb3yn9pd6wr2k.m3u8
 #EXTINF:-1 tvg-name="Shemaroo Umang" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/IND-Channel-Logo/refs/heads/main/20261127_094938.png" group-title="India 🇮🇳",Shemaroo Umang
 https://airtelapp.shemaroo.com/shemarooumang/smil:shemarooumangadp.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Shemaroo TV" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/IND-Channel-Logo/refs/heads/main/20261127_095043.png" group-title="India 🇮🇳",Shemaroo TV
@@ -187,6 +189,8 @@ https://cc-j2qrmdlg5y7lg.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da6
 https://cdn.pishow.tv/ott/live/1474/master.m3u8#fb:M3U_World_4K
 #EXTINF:-1 tvg-name="Khushboo Bangla" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Cartoon-Channel-Logo/refs/heads/main/20261127_124739.png" group-title="Cartoon 🧑‍🎄",Khushboo Bangla
 https://cdn.pishow.tv/ott/live/1473/master.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Cartoon Network HD" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Cartoon-Channel-Logo/refs/heads/main/20261201_224153.png" group-title="Cartoon 🧑‍🎄",Cartoon Network HD
+https://drk6xq0vhn.gpcdn.net/hls/cn_hd.m3u8
 #EXTINF:-1 tvg-name="Cartoon Network" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Cartoon-Channel-Logo/refs/heads/main/20261201_224153.png" group-title="Cartoon 🧑‍🎄",Cartoon Network
 https://tvsen5.aynaott.com/cartoonnetwork/index.m3u8?e=1784102579&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=9563d33da06516fd262e9156a110a8d8
 #EXTINF:-1 tvg-name="Sonic Bangla" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Cartoon-Channel-Logo/refs/heads/main/20261127_124828.png" group-title="Cartoon 🧑‍🎄",Sonic Bangla
@@ -279,6 +283,8 @@ https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.m3u8
 https://tvsen7.aynaott.com/ssport2hd/index.m3u8#skym3u.dev
 #EXTINF:-1 tvg-name="A Sports HD" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Sports-Channel-Logo/refs/heads/main/20261127_204412.png" group-title="Sports 🏀",A Sports HD
 https://go.skym3u.dev/live/55ce/47435ccdf035226a1a975a7be3e8c0a4e72e0f680e927abd8445e56f8a856d5391e93fb9545044d6e3add12c9b7a5f0a298b79cf2ae957ad7b91f296f1d615868f447ae537956248d437142f26.m3u8?s=6b75&id=zbqaoy
+#EXTINF:-1 tvg-name="Ten Cricket" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Sports-Channel-Logo/refs/heads/main/20261127_213121.png" group-title="Sports 🏀",Ten Cricket
+https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd_720/index.m3u8
 #EXTINF:-1 tvg-name="Ten Sports HD Pakistan" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Sports-Channel-Logo/refs/heads/main/20261127_213121.png" group-title="Sports 🏀",Ten Sports HD Pakistan
 https://live.msnetworks.net/ten-sports/master.m3u8
 #EXTINF:-1 tvg-name="Willow TV" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Sports-Channel-Logo/refs/heads/main/20261127_204541.png" group-title="Sports 🏀",Willow TV
