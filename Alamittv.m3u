@@ -285,8 +285,6 @@ https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.m3u8
 https://paid.ikf2zx.workers.dev/ch/1.m3u8
 #EXTINF:-1 tvg-name="PTV Sports" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Sports-Channel-Logo/refs/heads/main/20261127_204701.png" group-title="Sports 🏀",PTV Sports
 https://tvsen5.aynaott.com/kP9vX2mZ7qL5wN3t/index.m3u8
-#EXTINF:-1 tvg-name="Tapmad 1" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Sports-Channel-Logo/refs/heads/main/20261213_221942.png" group-title="Sports 🏀",Tapmad 1
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 #EXTINF:-1 tvg-name="Star Sports 2" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Sports-Channel-Logo/refs/heads/main/20261127_204314.png" group-title="Sports 🏀",Star Sports 2
 https://tvsen7.aynaott.com/ssport2hd/index.m3u8#skym3u.dev
 #EXTINF:-1 tvg-name="Ten Cricket" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Sports-Channel-Logo/refs/heads/main/20261127_213121.png" group-title="Sports 🏀",Ten Cricket
@@ -297,6 +295,10 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8
 #EXTINF:-1 tvg-name="Willow Sports" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Sports-Channel-Logo/refs/heads/main/20261127_204541.png" group-title="Sports 🏀",Willow Sports
 https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Tapmad 1" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Sports-Channel-Logo/refs/heads/main/20261213_221942.png" group-title="Sports 🏀",Tapmad 1
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+#EXTINF:-1 tvg-name="Tapmad 2" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Sports-Channel-Logo/refs/heads/main/20261213_221942.png" group-title="Sports 🏀",Tapmad 2
+https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8
 #EXTINF:-1 tvg-name="LALIGA (Real Madrid TV)" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Sports-Channel-Logo/refs/heads/main/20261127_204614.png" group-title="Sports 🏀",LALIGA (Real Madrid TV)
 https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8#skym3u.dev
 #EXTINF:-1 tvg-name="beIN Sports 1" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Sports-Channel-Logo/refs/heads/main/20261127_204751.png" group-title="Sports 🏀",beIN Sports 1
