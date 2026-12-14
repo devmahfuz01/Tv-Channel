@@ -106,7 +106,7 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b19
 #EXTINF:-1 tvg-name="Zee Bangla HD" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/IND-Channel-Logo/refs/heads/main/20261127_093335.png" group-title="India 🇮🇳",Zee Bangla HD
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8#fb:M3U_World_4K
 #EXTINF:-1 tvg-name="COLORS BANGLA" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/IND-Channel-Logo/refs/heads/main/20261127_093522.png" group-title="India 🇮🇳",COLORS BANGLA
-http://premiumtvs.space:80/live/1Aoen7elp5/IgMJ60tmAa/98882.ts
+http://103.114.11.37:8081/Colors-bangla/tracks-v1a1/mono.m3u8?token=sbox
 #EXTINF:-1 tvg-name="Sony Ahat HD" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/IND-Channel-Logo/refs/heads/main/20261127_093711.png" group-title="India 🇮🇳",Sony Ahat HD
 https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w_720/index.m3u8
 #EXTINF:-1 tvg-name="Jalsha Movies HD" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/IND-Channel-Logo/refs/heads/main/20261127_093417.png" group-title="India 🇮🇳",Jalsha Movies HD
