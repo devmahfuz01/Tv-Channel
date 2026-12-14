@@ -276,11 +276,13 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 #EXTINF:-1 tvg-name="Iqraa TV" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Islamic-Channel-Logo/refs/heads/main/20261127_202113.png" group-title="Religious 🕌",Iqraa TV
 https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8
 #EXTINF:-1 tvg-name="T Sports" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Sports-Channel-Logo/refs/heads/main/20261127_204244.png" group-title="Sports 🏀",T Sports
-https://go.skym3u.dev/live/55ce/70ca3e038e6d3b81461ae079f15c7a915c83bd9af5a7009105ddd6fdb03c908fcb60bf40dd81b978fee3bd2f6ccd0e692166f8ad51c404d32449400e754197eb4c3b720bf7dd271ffeebd5a85cc2f9d7d6261b2fb69cb01104.m3u8?s=ccd9&id=mpd5nj
+https://tvsen5.aynaott.com/Tndtrtnudrnur/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="T Sports HD" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Sports-Channel-Logo/refs/heads/main/20261127_204244.png" group-title="Sports 🏀",T Sports HD
 https://playztv-apps.pages.dev/ptv-sports/index.m3u8
 #EXTINF:-1 tvg-name="T Sports HD Backup" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Sports-Channel-Logo/refs/heads/main/20261127_204244.png" group-title="Sports 🏀",T Sports HD Backup
-https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.m3u8
+https://tvsen5.aynaott.com/Tndtrtnudrnur/index.m3u8
+#EXTINF:-1 tvg-name="A Sports HD" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Sports-Channel-Logo/refs/heads/main/20261127_204412.png" group-title="Sports 🏀",A Sports HD
+https://tvsen7.aynaott.com/asports-bkp/index.m3u8
 #EXTINF:-1 tvg-name="A Sports HD" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Sports-Channel-Logo/refs/heads/main/20261127_204412.png" group-title="Sports 🏀",A Sports HD
 https://paid.ikf2zx.workers.dev/ch/1.m3u8
 #EXTINF:-1 tvg-name="PTV Sports" tvg-logo="https://raw.githubusercontent.com/devmahfuz01/Sports-Channel-Logo/refs/heads/main/20261127_204701.png" group-title="Sports 🏀",PTV Sports
